@@ -1,0 +1,33 @@
+{
+  "name": "Star Scoop",
+  "slug": "star-scoop",
+  "packageName": "com.tinkercraft.starscoop",
+  "version": "1.0.0",
+  "category": "lifestyle",
+  "price": "0.00",
+  "icon": "\u2b50",
+  "iconImage": "icon.png",
+  "description": "Serious news, in words a kid can read \u2014 5 daily stories, quizzes, world map, and animal buddy rewards. Full standalone native Android app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "star-scoop.apk",
+  "notKidSafe": true,
+  "audience": "general",
+  "capabilities": {
+    "storage": true
+  },
+  "networkAllow": [
+    "https://zpqukknvppqcfctttfqu.supabase.co"
+  ],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ],
+  "ownerEmailSha256": "d260a27a61f2ae583b08298bd26d154d4514209e78585a48dd5b1eff8a7c5eee",
+  "networkPurposes": {
+    "https://zpqukknvppqcfctttfqu.supabase.co": "Fetch daily kid-safe news edition"
+  }
+}
